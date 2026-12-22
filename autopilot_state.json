@@ -1,6 +1,6 @@
 {
   "start_date": "2026-07-28",
-  "total_generated": 871,
+  "total_generated": 874,
   "history": [
     {
       "slug": "google-ads-maroc-guide-roi-2026",
@@ -5227,6 +5227,24 @@
       "title": "Meta Ads & Social Ads au Maroc : Stratégies d'Acquisition Client & Maximisation du ROI en 2026",
       "html_path": "/home/runner/work/DatRey.ma/DatRey.ma/blog/meta-ads-guide-acquisition-roi-216.html",
       "timestamp": "2026-12-22T15:27:48.636915"
+    },
+    {
+      "slug": "seo-guide-acquisition-roi-914",
+      "title": "Référencement Naturel (SEO) au Maroc : Stratégies d'Acquisition Client & Maximisation du ROI en 2026",
+      "html_path": "/home/runner/work/DatRey.ma/DatRey.ma/blog/seo-guide-acquisition-roi-914.html",
+      "timestamp": "2026-12-22T23:37:53.109035"
+    },
+    {
+      "slug": "cro-guide-acquisition-roi-612",
+      "title": "Optimisation des Conversions (CRO) au Maroc : Stratégies d'Acquisition Client & Maximisation du ROI en 2026",
+      "html_path": "/home/runner/work/DatRey.ma/DatRey.ma/blog/cro-guide-acquisition-roi-612.html",
+      "timestamp": "2026-12-22T23:38:01.599932"
+    },
+    {
+      "slug": "emailing-guide-acquisition-roi-416",
+      "title": "Emailing & Automation au Maroc : Stratégies d'Acquisition Client & Maximisation du ROI en 2026",
+      "html_path": "/home/runner/work/DatRey.ma/DatRey.ma/blog/emailing-guide-acquisition-roi-416.html",
+      "timestamp": "2026-12-22T23:38:09.833191"
     }
   ]
 }
