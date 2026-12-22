@@ -1,6 +1,6 @@
 {
   "start_date": "2026-07-28",
-  "total_generated": 865,
+  "total_generated": 868,
   "history": [
     {
       "slug": "google-ads-maroc-guide-roi-2026",
@@ -5191,6 +5191,24 @@
       "title": "Affichage Dynamique au Maroc : Stratégies d'Acquisition Client & Maximisation du ROI en 2026",
       "html_path": "/home/runner/work/DatRey.ma/DatRey.ma/blog/affichage-guide-acquisition-roi-834.html",
       "timestamp": "2026-12-21T17:26:29.398993"
+    },
+    {
+      "slug": "audit-guide-acquisition-roi-765",
+      "title": "Audit Digital au Maroc : Stratégies d'Acquisition Client & Maximisation du ROI en 2026",
+      "html_path": "/home/runner/work/DatRey.ma/DatRey.ma/blog/audit-guide-acquisition-roi-765.html",
+      "timestamp": "2026-12-22T01:07:46.102712"
+    },
+    {
+      "slug": "design-guide-acquisition-roi-894",
+      "title": "Design & Impression au Maroc : Stratégies d'Acquisition Client & Maximisation du ROI en 2026",
+      "html_path": "/home/runner/work/DatRey.ma/DatRey.ma/blog/design-guide-acquisition-roi-894.html",
+      "timestamp": "2026-12-22T01:07:55.152127"
+    },
+    {
+      "slug": "developpement-guide-acquisition-roi-903",
+      "title": "Développement Web & Mobile au Maroc : Stratégies d'Acquisition Client & Maximisation du ROI en 2026",
+      "html_path": "/home/runner/work/DatRey.ma/DatRey.ma/blog/developpement-guide-acquisition-roi-903.html",
+      "timestamp": "2026-12-22T01:08:04.655110"
     }
   ]
 }
